@@ -1,7 +1,7 @@
 ### Ripan Bhullar
 IT support analyst in Trail, BC. I work on Windows endpoint management, Active Directory and PowerShell automation.
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINK) · your.email@example.com
+[LinkedIn](www.linkedin.com/in/ripanjot) · ripanjotb10@gmail.com
 
 **Building:** a Windows Server / Active Directory lab on Proxmox
 **Learning:** Microsoft Intune, toward the MD-102 (Endpoint Administrator) exam
