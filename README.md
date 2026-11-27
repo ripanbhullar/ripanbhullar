@@ -11,10 +11,10 @@ IT support analyst in Trail, BC. I work on Windows endpoint management, Active D
 
 #### Projects
 
-**[Access Automation Tool](https://github.com/Bhu77ar/access-automation-tool)** · PowerShell, WinForms, Active Directory
+**[Access Automation Tool](https://github.com/ripanbhullar/access-automation-tool)** · PowerShell, WinForms, Active Directory
 Desktop tool for folder access requests at the help desk. It matches inconsistently written folder paths to their owners and AD groups, drafts the approval emails, and adds the user to the group once approved. I built it for my own ticket queue and it's now on version 15.
 
-**[Homelab](https://github.com/Bhu77ar/homelab)** · Proxmox, Windows Server, OPNsense, Tailscale
+**[Homelab](https://github.com/ripanbhullar/homelab)** · Proxmox, Windows Server, OPNsense, Tailscale
 A ThinkPad T14 running Proxmox. It hosts a domain controller for a test domain behind an OPNsense firewall VM, AdGuard Home in an LXC container, and Tailscale for remote access. Includes write-ups of each build step and what broke along the way.
 
 ---
